@@ -15,6 +15,12 @@ updates:
         patterns:
           - "homeassistant"
           - "pytest-homeassistant-custom-component"
+    ignore:
+      # Held back in requirements_test.txt until
+      # pytest-homeassistant-custom-component stops patching
+      # habluetooth.util.recover_adapter (removed in habluetooth 10).
+      - dependency-name: "habluetooth"
+        versions: [">=10"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
