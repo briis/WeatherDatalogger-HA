@@ -3,7 +3,7 @@
 # homeassistant== line below, or fixtures/test doubles drift out of sync
 # with the real integration environment. Bump both together; Dependabot
 # (.github/dependabot.yml) opens a PR whenever a new pair ships upstream.
-homeassistant==2026.10.4
+homeassistant==2026.12.2
 pytest-homeassistant-custom-component==0.13.375
 # habluetooth 10.x removed habluetooth.util.recover_adapter, which the
 # plugin's mock_bluetooth_adapters fixture still patches (0.13.375).
